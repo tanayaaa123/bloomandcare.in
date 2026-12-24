@@ -1,8 +1,8 @@
 export const PLANS=[
  {id:"2h",hrs:"2 hours",price:"₹600 – ₹700",note:"Short visit",icon:"Clock"},
  {id:"10h",hrs:"10 hours",price:"₹900 – ₹1,000",note:"Day shift",icon:"Sun"},
- {id:"12h",hrs:"12 hours",price:"₹10,000 – ₹11,000",note:"Day or night shift",icon:"Moon"},
- {id:"24h",hrs:"24 hours",price:"₹12,000 – ₹13,000",note:"Full day, live-in",icon:"CalendarDays"}];
+ {id:"12h",hrs:"12 hours",price:"₹1,000 – ₹1,100",note:"Day or night shift",icon:"Moon"},
+ {id:"24h",hrs:"24 hours",price:"₹1,200 – ₹1,400",note:"Full day, live-in",icon:"CalendarDays"}];
 export const GEN=["No preference","Female","Male"];
 export const SERVICES=[
  {id:"elder",icon:"HeartHandshake",ic:"m",name:"Elderly Care",short:"Gentle daily care",medical:false,items:["Personal hygiene and grooming","Bathing and toilet help","Feeding and medicine reminders","Walking and mobility support","Companionship and daily care"],

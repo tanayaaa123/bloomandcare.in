@@ -1,5 +1,5 @@
 import {Link} from "react-router-dom";import {motion} from "framer-motion";
-import {I,fade,WA} from "../lib.jsx";import {WHY,STEPS} from "../data.js";import {ServiceCards,Rates,Cards} from "../components.jsx";
+import {I,fade,WA} from "../lib.jsx";import {WHY,STEPS,SERVICES} from "../data.js";import {ServiceCards,Rates,Cards} from "../components.jsx";
 const Head=({t,p})=><div className="c"><motion.div {...fade}><h2>{t}</h2><p>{p}</p></motion.div></div>;
 export default function Home(){
  return <>
@@ -12,11 +12,9 @@ export default function Home(){
     <Link className="btn" to="/book"><I n="CalendarDays" s={19}/>Book a service</Link><Link className="btn o" to="/rates"><I n="IndianRupee" s={18}/>See rates</Link></motion.div>
    <div className="trust"><span><I n="Clock" s={17}/>2 to 24 hour plans</span><span><I n="Moon" s={17}/>Day and night</span><span><I n="Send" s={17}/>Quick online booking</span></div>
   </div>
-  <motion.div className="hv" initial={{opacity:0,scale:.9}} animate={{opacity:1,scale:1}} transition={{duration:.7}}>
-   <img src="/logo.jpg" alt="Bloom & Care logo"/>
-   <motion.div className="fl a" animate={{y:[0,-10,0]}} transition={{repeat:Infinity,duration:4}}><I n="Heart" s={26}/></motion.div>
-   <motion.div className="fl b" animate={{y:[0,10,0]}} transition={{repeat:Infinity,duration:5}}><I n="Leaf" s={26}/></motion.div>
-   <motion.div className="fl c2" animate={{y:[0,-8,0]}} transition={{repeat:Infinity,duration:4.5}}><I n="Baby" s={26}/></motion.div>
+  <motion.div className="hv" initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{duration:.6}}>
+   <div className="arch"><img src="/logo.jpg" alt="Bloom & Care logo"/></div>
+   <div className="quick">{SERVICES.map(v=><Link key={v.id} to={"/book?service="+v.id}><span className={"ic "+v.ic}><I n={v.icon} s={22}/></span><span><b>{v.name}</b><small>{v.short}</small></span></Link>)}</div>
   </motion.div>
  </div></div>
  <div className="wrap">
